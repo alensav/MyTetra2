@@ -2826,10 +2826,6 @@
     <record id="1793637546ool80jl7tz" name="Citilink" author="alensav" url="https://www.citilink.ru/order/" tags="Citilink" ctime="20261102193906" dir="1793637546cudwnemutu" file="text.html"/>
    </recordtable>
   </node>
-  <node crypt="1" icon="" id="179459910275gz9kdtgo" name="UkM1U0lNUAPHNV17jYDeE+IMyPNh7hteb0MxxojB9zdPpImxAhM1zkRgPZnyCjb/">
-   <recordtable>
-    <record id="1795940483xqxp52bbck" name="UkM1U0lNUAPRdLwdipJ+klC2FXPoDYpzwZretPmOvxEdwfyTGmvut5+GQfkkI+QsMg0IkfYk0q5uZe57uwczRwZ3xM5A+hl0TyV4AgSwm6QFIMwphotyuVK226ajn/uc8pt5jZlpi+wPHCHsNv+UHNQFoipgCiRPO71c+o7oCnxIhhDqr2ZPFXvuVrsrSsfl25byt/LwSKLz6iQ6oqiChVU3lbw7cCgeyvBWxpctagLrxFRMVI8g/9r/eVfeXD3Zthkyj9KR50azuww0yFVHc+PKpdmkw4sj3dKfvbiCF3itdd4wSd3Ll/LL7hin4z4jaXe3EJtK/8VIs3WpaTnZZKjkvlIMDrBAUkIao71aB8Po196AwIq4qA==" author="" url="" tags="" ctime="20261129112123" dir="1795940483vflddvrpsx" file="text.html" crypt="1"/>
-   </recordtable>
-  </node>
+  <node crypt="1" icon="" id="179459910275gz9kdtgo" name="UkM1U0lNUAPHNV17jYDeE+IMyPNh7hteb0MxxojB9zdPpImxAhM1zkRgPZnyCjb/"/>
  </content>
 </root>
