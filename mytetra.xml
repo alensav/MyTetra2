@@ -2834,12 +2834,17 @@
   <node crypt="" icon="" id="1795942665t9alapw36s" name="Clipper">
    <recordtable>
     <record id="1795970471kbh9cs9vns" name="Clip 2026-11-29 19:41:11" author="alensavas" url="" tags="clipper" ctime="20261129194111" dir="1795970471orkjtbcjg2" file="text.html"/>
-       <record id="1796205599r94shk76y1" name="Clip 2026-12-02 12:59:59" author="alensavas" url="" tags="clipper" ctime="20261202125959" dir="1796205599j857ux5jyc" file="text.html"/>
-</recordtable>
+    <record id="1796205599r94shk76y1" name="Clip 2026-12-02 12:59:59" author="alensavas" url="" tags="clipper" ctime="20261202125959" dir="1796205599j857ux5jyc" file="text.html"/>
+   </recordtable>
   </node>
   <node crypt="" id="1796144339dp6wk54nco" name="VPS_MONITOR">
    <recordtable>
     <record id="1796144394ey9d7ibnye" name="краткая и структурированная инструкция" author="alensav" url="https://chat.deepseek.com/a/chat/s/42fccd07-0058-4179-afb9-d8af9af8afff" tags="VPS_MONITOR" ctime="20261201195954" dir="1796144394aaww6giaju" file="text.html"/>
+   </recordtable>
+  </node>
+  <node crypt="" id="1796205685i8hd5olxgy" name="Winboard">
+   <recordtable>
+    <record id="179620573131xqzsy7r7" name="WinBoat " author="alensav" url="https://github.com/winboat-org/winboat" tags="WinBoat" ctime="20261202130211" dir="1796205731jbbh4w5ptl" file="text.html"/>
    </recordtable>
   </node>
  </content>
