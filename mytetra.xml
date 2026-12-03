@@ -2845,12 +2845,16 @@
   <node crypt="1" icon="" id="1796205685i8hd5olxgy" name="UkM1U0lNUANiszGpIBDllcOiSdYZbG/WtKvHOjn42t+jRquSPXo3PlUTj1q4DFke">
    <recordtable>
     <record id="179620573131xqzsy7r7" name="UkM1U0lNUAMxFWwMH1yfF5ifOP9OvuKnFdER1U05v6odR7y3yab2q0d8xZfein32" author="UkM1U0lNUAOGC1yCff5lr6joLOaJoRH9HIutPkD9HvSRi6vpMBXw/kCTT7c+8fxC" url="UkM1U0lNUANRfWLakR9gnJAfBOi/wO6rpgWlNNqLErK6YqkWWvTXs172EODLKlFPS7j9jhhbTUmXDviTupLrLSfVlRzTIltCYnQbSuQCZtk=" tags="UkM1U0lNUAP87H6Mus8KHC3i7KhVKZQYCRj8UuxqHr7vx1Q+IOO7kQGkwYs09p5i" ctime="20261202130211" dir="1796205731jbbh4w5ptl" file="text.html" crypt="1"/>
-    <record id="1796307346llh1ko9bok" name="UkM1U0lNUANIF4RaoW5WwLKw2nG2CzlnpENiX/qGG1NaLNBefI2mJA4NVgA97vHr" author="UkM1U0lNUAP0VLkJWxpRcxSgykUA8Zq2VsIPuCrRk/nPR7eVt9qOybQMMwEVnHJX" url="UkM1U0lNUAMqTyLp7KneQPnqm52cTNu5bW9F06Qb+szowtrRPUK4UnpjCJBaC+mEGoRLR2hbdulxoNmzIPoEG/KgrdMStzfl4RH2QTAlnwspP8qW3Q8U4FXvJi7a1P3Gh3srlm9jfIRaIBmhFcDd1w==" tags="UkM1U0lNUAMxsfhHnBJx6/ozhUu+whzJkLNDDNztiatqKDsg1kpKMI06ZA1tc5tI" ctime="20261203171546" dir="1796307346qt7aw2433l" file="text.html" crypt="1"/>
    </recordtable>
   </node>
   <node crypt="" id="1796285037yc96hzqom5" name="Linux_DOOKS_commands">
    <recordtable>
     <record id="1796285166y2qyh9hg9t" name="service" author="alensav" url="https://web.telegram.org/k/#@bash_ready" tags="linux" ctime="20261203110606" dir="1796285166rqr7o8d0vp" file="text.html"/>
+   </recordtable>
+  </node>
+  <node crypt="1" icon="" id="17963076970mjc3204sw" name="UkM1U0lNUAPYTiBkWSXcfzJ0F83Fd6P0sKmwBRtJcb6XD5pmEPx66/69y9zo+IBA">
+   <recordtable>
+    <record id="1796307346llh1ko9bok" name="UkM1U0lNUANIF4RaoW5WwLKw2nG2CzlnpENiX/qGG1NaLNBefI2mJA4NVgA97vHr" author="UkM1U0lNUAP0VLkJWxpRcxSgykUA8Zq2VsIPuCrRk/nPR7eVt9qOybQMMwEVnHJX" url="UkM1U0lNUAMqTyLp7KneQPnqm52cTNu5bW9F06Qb+szowtrRPUK4UnpjCJBaC+mEGoRLR2hbdulxoNmzIPoEG/KgrdMStzfl4RH2QTAlnwspP8qW3Q8U4FXvJi7a1P3Gh3srlm9jfIRaIBmhFcDd1w==" tags="UkM1U0lNUAMxsfhHnBJx6/ozhUu+whzJkLNDDNztiatqKDsg1kpKMI06ZA1tc5tI" ctime="20261203172158" dir="1796307346qt7aw2433l" file="text.html" crypt="1"/>
    </recordtable>
   </node>
  </content>
