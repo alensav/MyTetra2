@@ -2847,5 +2847,10 @@
     <record id="179620573131xqzsy7r7" name="WinBoat " author="alensav" url="https://github.com/winboat-org/winboat" tags="WinBoat" ctime="20261202130211" dir="1796205731jbbh4w5ptl" file="text.html"/>
    </recordtable>
   </node>
+  <node crypt="" id="1796285037yc96hzqom5" name="Linux_DOOKS_commands">
+   <recordtable>
+    <record id="1796285166y2qyh9hg9t" name="service" author="alensav" url="https://web.telegram.org/k/#@bash_ready" tags="linux" ctime="20261203110606" dir="1796285166rqr7o8d0vp" file="text.html"/>
+   </recordtable>
+  </node>
  </content>
 </root>
