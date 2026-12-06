@@ -2863,6 +2863,10 @@
     <record id="17963817722lsozhq9q6" name="Чат с нейросетями онлайн — GPT, Claude, Gemini и другие" author="alensav" url="https://umnik.ai/chat/d8d62810-fab0-4d15-99bb-33c993a5e5cf" tags="umnik" ctime="20261204135612" dir="1796381772a1yaztfhk5" file="text.html"/>
    </recordtable>
   </node>
-  <node crypt="" id="1796583360oczn8eq0m3" name="SNIPS"/>
+  <node crypt="" id="1796583360oczn8eq0m3" name="SNIPS">
+   <recordtable>
+    <record id="1796583448oxsvui22o5" name="SNIPC" author="alensav" url="https://github.com/GraffGit/snipc" tags="фрагмент" ctime="20261206215728" dir="1796583448mvfnna40xw" file="text.html"/>
+   </recordtable>
+  </node>
  </content>
 </root>
