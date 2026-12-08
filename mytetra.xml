@@ -2883,5 +2883,10 @@
     <record id="1796747096w4ot110bip" name="Обзор возможностей FolderHost и рекомендуемый порядок его использования" author="alensav" url="https://chat.qwen.ai/c/4877173c-b612-40d0-b526-cb7bd165e7a4" tags="folderhost" ctime="20261208192456" dir="1796747096mamsb0uqim" file="text.html"/>
    </recordtable>
   </node>
+  <node crypt="" id="17967516198sprwwu57u" name="Oh_">
+   <recordtable>
+    <record id="1796751661urq7tbstey" name="Oh-my-mermaid" author="alensav" url="https://github.com/oh-my-mermaid/oh-my-mermaid" tags="Oh-my-mermaid" ctime="20261208204101" dir="17967516616w1mokj4f5" file="text.html"/>
+   </recordtable>
+  </node>
  </content>
 </root>
