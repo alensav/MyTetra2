@@ -2908,6 +2908,10 @@
     <record id="17972682786qws6dj2yg" name="&#10;Note_ Desktop " author="alensav" url="https://chat.deepseek.com/a/chat/s/146e16b2-b8a4-4991-9b4f-f5eecba32f10" tags="Note Desktop" ctime="20261214201118" dir="1797268278em09xt705b" file="text.html"/>
    </recordtable>
   </node>
-  <node crypt="" id="1797498736qajo9d21ko" name="58339_duwi"/>
+  <node crypt="" id="1797498736qajo9d21ko" name="58339_duwi">
+   <recordtable>
+    <record id="1797499053q2wgka7cwu" name="Duwi_58339" author="alensav" url="https://mobilradio.ru/information/manuals/duwi-58339.htm" tags="duwi 58339" ctime="20261217121733" dir="1797499053f8jk6y42js" file="text.html"/>
+   </recordtable>
+  </node>
  </content>
 </root>
