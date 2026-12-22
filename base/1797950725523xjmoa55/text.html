@@ -1,0 +1,186 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd">
+<html><head><meta name="qrichtext" content="1" /><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><style type="text/css">
+p, li { white-space: pre-wrap; }
+</style></head><body style=" font-family:'DejaVu Sans'; font-size:11pt; font-weight:400; font-style:normal;">
+<p align="center" style=" margin-top:18px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt; font-weight:600;">SysWatch </span></p>
+<p align="center" style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt; font-weight:600;">Диагностика системы в вашем терминале. </span></p>
+<p align="center" style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><img src="image1797950653qlcle3g4yt.png" /><span style=" font-family:'Verdana'; font-size:10pt;"> </span><img src="image179795065337ok0y0vlx.png" /><span style=" font-family:'Verdana'; font-size:10pt;"> </span><img src="image1797950653gdaxz9kay7.png" /><span style=" font-family:'Verdana'; font-size:10pt;"> </span><img src="image1797950653x4s9q7smbr.png" /><span style=" font-family:'Verdana'; font-size:10pt;"> </span><img src="image1797950653vuezueduqz.png" /><span style=" font-family:'Verdana'; font-size:10pt;"> </span></p>
+<p align="center" style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><img src="image1797950653rmshjrq31o.png" /><span style=" font-family:'Verdana'; font-size:10pt;"> </span></p>
+<p align="center" style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><img src="image1797950653qetj3z6v1x.png" /><span style=" font-family:'Verdana'; font-size:10pt;"> </span></p>
+<p align="center" style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt; font-style:italic;">Активность системы в реальном времени </span><span style=" font-family:'Monospace'; font-size:10pt; font-style:italic;">syswatch --dense</span><span style=" font-family:'Verdana'; font-size:10pt; font-style:italic;">. </span></p>
+<p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Отслеживайте активность ЦП, памяти, дисков, процессов, графического процессора, энергопотребления и сети в macOS и Linux. Просматривайте недавнюю историю, записывайте сессии и исследуйте всплески с помощью эвристических карточек аномалий. SysWatch работает только в режиме чтения и не требует прав суперпользователя; доступные измерения зависят от вашей платформы и прав доступа. </span></p>
+<p style=" margin-top:16px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt; font-weight:600;">Установить </span></p>
+<p style=" margin-top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Monospace'; font-size:10pt;">brew install syswatch                 # macOS / Linux</span></p>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Monospace'; font-size:10pt;">nix-shell -p syswatch                 # NixOS / Nix</span></p>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Monospace'; font-size:10pt;">paru -S syswatch                      # Arch (AUR)</span></p>
+<p style=" margin-top:0px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Monospace'; font-size:10pt;">cargo install syswatch                # build from source with Rust</span></p>
+<p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><a href="https://github.com/matthart1983/syswatch/releases/latest"><span style=" font-family:'Verdana'; font-size:10pt; text-decoration: underline; color:#2980b9;">Предварительно собранные бинарные файлы </span></a><span style=" font-family:'Verdana'; font-size:10pt;">Доступны для macOS и Linux (x86_64 и aarch64), со статическими сборками для Linux. а также сборка для armv5te, предназначенная для более старого оборудования NAS. </span><a href="https://github.com/matthart1983/syswatch/blob/main/docs/REFERENCE.md#build-from-source"><span style=" font-family:'Verdana'; font-size:10pt; text-decoration: underline; color:#2980b9;">Собрать из исходного кода </span></a><span style=" font-family:'Verdana'; font-size:10pt;">. </span></p>
+<p style=" margin-top:16px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt; font-weight:600;">Бегать </span></p>
+<p style=" margin-top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Monospace'; font-size:10pt;">syswatch                       # twelve tabs, default 1 Hz refresh</span></p>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Monospace'; font-size:10pt;">syswatch --lite                # one 80×24 screen</span></p>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Monospace'; font-size:10pt;">syswatch --dense               # all main subsystems, designed for 130×44</span></p>
+<p style=" margin-top:0px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Monospace'; font-size:10pt;">syswatch --tab procs           # start on Processes</span></p>
+<p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Monospace'; font-size:10pt;">1</span><span style=" font-family:'Verdana'; font-size:10pt;">– </span><span style=" font-family:'Monospace'; font-size:10pt;">9</span><span style=" font-family:'Verdana'; font-size:10pt;">, </span><span style=" font-family:'Monospace'; font-size:10pt;">0</span><span style=" font-family:'Verdana'; font-size:10pt;">, </span><span style=" font-family:'Monospace'; font-size:10pt;">-</span><span style=" font-family:'Verdana'; font-size:10pt;"> и </span><span style=" font-family:'Monospace'; font-size:10pt;">+</span><span style=" font-family:'Verdana'; font-size:10pt;">переключить вкладки. </span><span style=" font-family:'Monospace'; font-size:10pt;">V</span><span style=" font-family:'Verdana'; font-size:10pt;">циклические виды, </span><span style=" font-family:'Monospace'; font-size:10pt;">?</span><span style=" font-family:'Verdana'; font-size:10pt;">оказывает помощь, </span><span style=" font-family:'Monospace'; font-size:10pt;">q</span><span style=" font-family:'Verdana'; font-size:10pt;">увольняется. Использовать </span><span style=" font-family:'Monospace'; font-size:10pt;">←</span><span style=" font-family:'Verdana'; font-size:10pt;">/ </span><span style=" font-family:'Monospace'; font-size:10pt;">→</span><span style=" font-family:'Verdana'; font-size:10pt;">стереть недавнюю историю и </span><span style=" font-family:'Monospace'; font-size:10pt;">End</span><span style=" font-family:'Verdana'; font-size:10pt;">вернуться в прямой эфир. </span></p>
+<p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><a href="https://github.com/matthart1983/syswatch/blob/main/docs/REFERENCE.md#keys"><span style=" font-family:'Verdana'; font-size:10pt; text-decoration: underline; color:#2980b9;">Все сочетания клавиш </span></a><span style=" font-family:'Verdana'; font-size:10pt;">· </span><a href="https://github.com/matthart1983/syswatch/blob/main/demo.gif"><span style=" font-family:'Verdana'; font-size:10pt; text-decoration: underline; color:#2980b9;">Полная демонстрация </span></a></p>
+<p style=" margin-top:16px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt; font-weight:600;">Вкладки </span></p>
+<table border="0" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px;" cellspacing="2" cellpadding="0"><thead>
+<tr>
+<td>
+<p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><a name="user-content-the-tabs"></a><span style=" font-family:'Verdana'; font-size:10pt; font-weight:600;">К</span><span style=" font-family:'Verdana'; font-size:10pt; font-weight:600;">люч </span></p></td>
+<td>
+<p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt; font-weight:600;">Вкладка </span></p></td>
+<td>
+<p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt; font-weight:600;">Шоу </span></p></td></tr></thead>
+<tr>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">1 </span></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Обзор </span></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Активность в различных подсистемах </span></p></td></tr>
+<tr>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">2 </span></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Процессор </span></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Использование ЦП, загрузка и активность каждого ядра. </span></p></td></tr>
+<tr>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">3 </span></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Память </span></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Использование памяти, файл подкачки и давление </span></p></td></tr>
+<tr>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">4 </span></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Диски </span></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">операции чтения/записи на диске </span></p></td></tr>
+<tr>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">5 </span></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Файловые системы </span></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Емкость, использование инодов и монтирование </span></p></td></tr>
+<tr>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">6 </span></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Процессы </span></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Процессы, использование ресурсов, сортировка и фильтрация </span></p></td></tr>
+<tr>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">7 </span></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">GPU </span></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Использование ресурсов и памяти, где это возможно. </span></p></td></tr>
+<tr>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">8 </span></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Власть </span></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Измерения заряда батареи и доступной мощности </span></p></td></tr>
+<tr>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">9 </span></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Услуги </span></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">службы systemd или launchd </span></p></td></tr>
+<tr>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">0 </span></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Сеть </span></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Сетевой трафик </span></p></td></tr>
+<tr>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">- </span></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Хронология </span></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Сессионные события и очистка истории </span></p></td></tr>
+<tr>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">+ </span></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Аналитические выводы </span></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Аномалии и предлагаемые вкладки для исследования </span></p></td></tr></table>
+<p style=" margin-top:16px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt; font-weight:600;">Мнения </span></p>
+<table border="0" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px;" cellspacing="2" cellpadding="0"><thead>
+<tr>
+<td>
+<p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><a name="user-content-views"></a><span style=" font-family:'Verdana'; font-size:10pt; font-weight:600;">В</span><span style=" font-family:'Verdana'; font-size:10pt; font-weight:600;">ид </span></p></td>
+<td>
+<p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt; font-weight:600;">Размер </span></p></td>
+<td>
+<p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt; font-weight:600;">Для </span></p></td></tr></thead>
+<tr>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Полный </span></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Вкладка </span></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Исследование отдельных подсистем </span></p></td></tr>
+<tr>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Немного ( </span><span style=" font-family:'Monospace'; font-size:10pt;">--lite</span><span style=" font-family:'Verdana'; font-size:10pt;">) </span></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">80×24 </span></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">SSH-сессии и небольшие терминалы </span></p></td></tr>
+<tr>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Плотный ( </span><span style=" font-family:'Monospace'; font-size:10pt;">--dense</span><span style=" font-family:'Verdana'; font-size:10pt;">) </span></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Предназначен для размеров 130×44 </span></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">ЦП, память, сеть, ядра, диск и процессы в совокупности. </span></p></td></tr></table>
+<p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">В плотной местности </span><span style=" font-family:'Monospace'; font-size:10pt;">1</span><span style=" font-family:'Verdana'; font-size:10pt;">– </span><span style=" font-family:'Monospace'; font-size:10pt;">6</span><span style=" font-family:'Verdana'; font-size:10pt;">увеличить панель и </span><span style=" font-family:'Monospace'; font-size:10pt;">Esc</span><span style=" font-family:'Verdana'; font-size:10pt;">Восстанавливает сетку. </span><a href="https://github.com/matthart1983/syswatch/blob/main/docs/REFERENCE.md#dense-view"><span style=" font-family:'Verdana'; font-size:10pt; text-decoration: underline; color:#2980b9;">Просмотреть подробности </span></a><span style=" font-family:'Verdana'; font-size:10pt;">· </span><a href="https://github.com/matthart1983/syswatch/blob/main/demo-lite.gif"><span style=" font-family:'Verdana'; font-size:10pt; text-decoration: underline; color:#2980b9;">Облегченная демоверсия </span></a></p>
+<p style=" margin-top:16px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt; font-weight:600;">Записывать и сообщать </span></p>
+<p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Нажимать </span><span style=" font-family:'Monospace'; font-size:10pt;">R</span><span style=" font-family:'Verdana'; font-size:10pt;">записать интерактивную сессию или </span><span style=" font-family:'Monospace'; font-size:10pt;">S</span><span style=" font-family:'Verdana'; font-size:10pt;">сохранить снимок. </span></p>
+<p style=" margin-top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Monospace'; font-size:10pt;">syswatch --record --keep 24h          # foreground recording without a TUI</span></p>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Monospace'; font-size:10pt;">syswatch --replay session.swr         # replay a recording</span></p>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Monospace'; font-size:10pt;">syswatch snapshot --json             # one live sample</span></p>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Monospace'; font-size:10pt;">syswatch why                         # sample for 30s, explain detected anomalies</span></p>
+<p style=" margin-top:0px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Monospace'; font-size:10pt;">syswatch diff before.swr after.swr   # compare recordings</span></p>
+<p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Функция Live scrubbing вмещает 120 образцов (две минуты при стандартной частоте обновления). Запись более длительных сессий на диск. Безмониторная запись автоматически ротирует файлы и удаляет старые. фрагменты в соответствии с </span><span style=" font-family:'Monospace'; font-size:10pt;">--keep</span><span style=" font-family:'Verdana'; font-size:10pt;">Он работает до тех пор, пока его не остановят. </span><a href="https://github.com/matthart1983/syswatch/blob/main/docs/REFERENCE.md#whats-distinctive"><span style=" font-family:'Verdana'; font-size:10pt; text-decoration: underline; color:#2980b9;">Детали записи и отчета </span></a><span style=" font-family:'Verdana'; font-size:10pt;">. </span></p>
+<p style=" margin-top:16px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt; font-weight:600;">Документы </span></p>
+<table border="0" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px;" cellspacing="2" cellpadding="0"><thead>
+<tr>
+<td></td>
+<td></td></tr></thead>
+<tr>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><a name="user-content-docs"></a><a href="https://github.com/matthart1983/syswatch/blob/main/docs/REFERENCE.md"><span style=" font-family:'Verdana'; font-size:10pt; text-decoration: underline; color:#2980b9;">С</span></a><span style=" font-family:'Verdana'; font-size:10pt; text-decoration: underline; color:#2980b9;">сылка </span></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Элементы управления, просмотр, запись и отчеты. </span></p></td></tr>
+<tr>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><a href="https://github.com/matthart1983/syswatch/blob/main/docs/REFERENCE.md#scope"><span style=" font-family:'Verdana'; font-size:10pt; text-decoration: underline; color:#2980b9;">Поддержка платформы </span></a></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Датчики, разрешения, поддержка NVIDIA и ZFS. </span></p></td></tr>
+<tr>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><a href="https://github.com/matthart1983/syswatch/blob/main/docs/REFERENCE.md#architecture"><span style=" font-family:'Verdana'; font-size:10pt; text-decoration: underline; color:#2980b9;">Архитектура </span></a></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Коллекционеры, история, визуализация и обновление модели. </span></p></td></tr>
+<tr>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><a href="https://github.com/matthart1983/syswatch/blob/main/SECURITY.md"><span style=" font-family:'Verdana'; font-size:10pt; text-decoration: underline; color:#2980b9;">Безопасность </span></a></p></td>
+<td>
+<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Политика безопасности </span></p></td></tr></table>
+<p style=" margin-top:16px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt; font-weight:600;">Связанный </span></p>
+<p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><a href="https://github.com/matthart1983/netwatch"><span style=" font-family:'Verdana'; font-size:10pt; text-decoration: underline; color:#2980b9;">NetWatch </span></a><span style=" font-family:'Verdana'; font-size:10pt;">занимается диагностикой сети; </span><a href="https://github.com/matthart1983/diskwatch"><span style=" font-family:'Verdana'; font-size:10pt; text-decoration: underline; color:#2980b9;">DiskWatch </span></a><span style=" font-family:'Verdana'; font-size:10pt;">отслеживает активность диска. Они используют одинаковую компоновку терминала и цветовую палитру. </span></p>
+<p style=" margin-top:16px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt; font-weight:600;">Спасибо </span></p>
+<p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Verdana'; font-size:10pt;">Сообщество разработчиков пакетов поддерживает пакеты Nix и Arch. </span><a href="https://repology.org/project/syswatch/versions"><span style=" font-family:'Verdana'; font-size:10pt; text-decoration: underline; color:#2980b9;">Repology </span></a><span style=" font-family:'Verdana'; font-size:10pt;">отслеживает версии пакетов. Сообщайте о проблемах с упаковкой упаковщикам и </span><a href="https://github.com/matthart1983/syswatch/issues"><span style=" font-family:'Verdana'; font-size:10pt; text-decoration: underline; color:#2980b9;">Здесь обнаружены ошибки SysWatch </span></a><span style=" font-family:'Verdana'; font-size:10pt;">. </span></p>
+<p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Verdana'; font-size:10pt; font-weight:600;"><br /></p></body></html>
