@@ -2936,5 +2936,10 @@
     <record id="1797950725evjnu220x4" name="SysWatch _NOTES" author="alensav" url="https://github.com/matthart1983/syswatch" tags="SysWatch" ctime="20261222174525" dir="1797950725523xjmoa55" file="text.html"/>
    </recordtable>
   </node>
+  <node crypt="" id="1797955407j5669h91d3" name="gemini">
+   <recordtable>
+    <record id="1797955471lf3jbk2dnd" name="GeMini" author="alensav" url="https://gemini.google.com/notebooks/splash?dest=create" tags="gemini" ctime="20261222190431" dir="17979554714tmvznt1zk" file="text.html"/>
+   </recordtable>
+  </node>
  </content>
 </root>
