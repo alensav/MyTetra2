@@ -2941,6 +2941,10 @@
     <record id="1797955471lf3jbk2dnd" name="GeMini" author="alensav" url="https://gemini.google.com/notebooks/splash?dest=create" tags="gemini" ctime="20261222190431" dir="17979554714tmvznt1zk" file="text.html"/>
    </recordtable>
   </node>
-  <node crypt="" id="1798055186khfv9j54p4" name="RGY"/>
+  <node crypt="" id="1798055186khfv9j54p4" name="RGY">
+   <recordtable>
+    <record id="1798055323yfoxeqez60" name="Рабочая инструкция" author="alensav" url="chat.qwen.ai/c/32a392f0-d791-4505-ba7d-d150597ba033?memberPlan=all" tags="rgy" ctime="20261223224843" dir="1798055323sdaz1e4phv" file="text.html"/>
+   </recordtable>
+  </node>
  </content>
 </root>
