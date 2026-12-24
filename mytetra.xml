@@ -2946,5 +2946,10 @@
     <record id="1798055323yfoxeqez60" name="Рабочая инструкция" author="alensav" url="chat.qwen.ai/c/32a392f0-d791-4505-ba7d-d150597ba033?memberPlan=all" tags="rgy" ctime="20261223224843" dir="1798055323sdaz1e4phv" file="text.html"/>
    </recordtable>
   </node>
+  <node crypt="" id="1798128634v7wec0ev5g" name="Doc_TERMINAL">
+   <recordtable>
+    <record id="179812872810s181bxbj" name="Как просмотреть файлы .doc в терминале " author="alensav" url="https://chat.qwen.ai/c/3e56eae5-e6c6-4e22-801f-ae5e5af11f03" tags="doc терминал" ctime="20261224191208" dir="17981287280wxwr9d54y" file="text.html"/>
+   </recordtable>
+  </node>
  </content>
 </root>
